@@ -1,21 +1,21 @@
 {
-  "versionCode": 4,
-  "versionName": "0.3.0",
-  "notas": "Actualizacion automatica, lista unica de televisores, agregar y eliminar TV, mensajes en pantalla.",
+  "versionCode": 5,
+  "versionName": "0.3.1",
+  "notas": "Mensaje en 3/4 de la pantalla con cuenta regresiva; boton para el permiso de mensajes.",
   "apk": {
     "celular": {
-      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-celular-0.3.0.apk",
-      "sha256": "8ef37f90aafac1bdf4cb4e12cd0fdf7d721ab6baced765e0d867f94e7b68389f",
+      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-celular-0.3.1.apk",
+      "sha256": "c7aa39334d00d5c3b1ca18d89bcc4bceec663b13dda5a37e6491d5212c9a1b37",
       "bytes": 1526089
     },
     "tv": {
-      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tv-0.3.0.apk",
-      "sha256": "61ca3763d94d625b5b1a95b71e4b80317e0af904d07c2a81882369097c1137ad",
+      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tv-0.3.1.apk",
+      "sha256": "7518a7efcb61cc61381a796257546fedabcbb6b22abc957294996f3f8991b491",
       "bytes": 1526749
     },
     "tvcompleto": {
-      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tvcompleto-0.3.0.apk",
-      "sha256": "0b60b39f4e015f0efcad9e0e858ae450d28e96cc4f9aa9b1f68640c0c4d8967d",
+      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tvcompleto-0.3.1.apk",
+      "sha256": "973e83668a37e85b1f185dc1cc0f55e4fbca197b303652df741f821edd60da69",
       "bytes": 1527673
     }
   }
