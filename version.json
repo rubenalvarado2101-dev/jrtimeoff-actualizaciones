@@ -1,22 +1,22 @@
 {
-  "versionCode": 7,
-  "versionName": "0.3.3",
-  "notas": "Icono con fondo transparente (logo RDC).",
+  "versionCode": 8,
+  "versionName": "0.3.4",
+  "notas": "Diseno nuevo y TV encendidos primero en la lista.",
   "apk": {
     "celular": {
-      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-celular-0.3.3.apk",
-      "sha256": "97c24fb2654f46b3836a53a8f467629a8f9de5b0a939d4cf5e0f536a1b0bfede",
-      "bytes": 1813277
+      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-celular-0.3.4.apk",
+      "sha256": "565953df40a5d8ecd75a32c4766269e44bce1a00bbec4e41fa5d4f3accb23ab0",
+      "bytes": 1846637
     },
     "tv": {
-      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tv-0.3.3.apk",
-      "sha256": "5410f79c7e081246825013b7deae0d2362afdb75c0a87c3ec497bd7f05d431a1",
-      "bytes": 1813933
+      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tv-0.3.4.apk",
+      "sha256": "d98d012395068307c3654f994b87545884972c6295016cc0d48d53c7afe1893e",
+      "bytes": 1847293
     },
     "tvcompleto": {
-      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tvcompleto-0.3.3.apk",
-      "sha256": "3a9ccc8938635addd98ffdb83af3dbe04867380823b61d24f62282a04527213d",
-      "bytes": 1814857
+      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tvcompleto-0.3.4.apk",
+      "sha256": "b8d356057e809f5b95a5475bafe249cc02ea67d7d65450fdfd8f73a4be010f61",
+      "bytes": 1848217
     }
   }
 }
