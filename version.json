@@ -1,21 +1,21 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.2",
-  "notas": "Icono nuevo con el logo RDC Ruben Alvarado - Contador Publico.",
+  "versionCode": 7,
+  "versionName": "0.3.3",
+  "notas": "Icono con fondo transparente (logo RDC).",
   "apk": {
     "celular": {
-      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-celular-0.3.2.apk",
-      "sha256": "cbb20c39629863204a1b7a6306b1807cca69334d3e65e7867a37e7f0c86f4e1c",
+      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-celular-0.3.3.apk",
+      "sha256": "97c24fb2654f46b3836a53a8f467629a8f9de5b0a939d4cf5e0f536a1b0bfede",
       "bytes": 1813277
     },
     "tv": {
-      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tv-0.3.2.apk",
-      "sha256": "25a5d7e2121e036567baa2f8211f406f7e7d569b7a2bd56a306907423aa5a30d",
+      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tv-0.3.3.apk",
+      "sha256": "5410f79c7e081246825013b7deae0d2362afdb75c0a87c3ec497bd7f05d431a1",
       "bytes": 1813933
     },
     "tvcompleto": {
-      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tvcompleto-0.3.2.apk",
-      "sha256": "1e49d834a613435ee82f3a769e1c472ffb9b5ffb2953ebfec1db5892f4a6f928",
+      "url": "https://raw.githubusercontent.com/rubenalvarado2101-dev/jrtimeoff-actualizaciones/main/JRTimeOFF-tvcompleto-0.3.3.apk",
+      "sha256": "3a9ccc8938635addd98ffdb83af3dbe04867380823b61d24f62282a04527213d",
       "bytes": 1814857
     }
   }
